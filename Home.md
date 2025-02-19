@@ -11,12 +11,12 @@
 - Plataforma independiente gracias a la JVM  
 - Frameworks populares: Spring, Hibernate  
 
-### 🌐 JavaScript (JavaScript)  
+### 🌐 [JavaScript](JavaScript)  
 - Lenguaje principal para desarrollo web  
 - Funciona en el navegador y en el servidor (Node.js)  
 - Frameworks populares: React, Angular, Vue  
 
-### 🐍 Python (Python)  
+### 🐍 [Python](Python)  
 - Fácil de aprender y sintaxis clara  
 - Usado en desarrollo web, ciencia de datos e inteligencia artificial  
 - Frameworks populares: Django, Flask  
