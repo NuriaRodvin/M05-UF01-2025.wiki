@@ -3,6 +3,28 @@
 🚀 *Explorando herramientas y tecnologías para un desarrollo eficiente*  
 
 Un entorno de desarrollo es el conjunto de herramientas, software y configuraciones utilizadas por los programadores para escribir, probar y depurar código de manera eficiente. Su objetivo es proporcionar un espacio optimizado para el desarrollo de software, mejorando la productividad y minimizando errores.
+
+Componentes clave de un entorno de desarrollo:
+
+Editor de código o IDE (Entorno de Desarrollo Integrado)
+Ejemplos: Visual Studio Code, IntelliJ IDEA, Eclipse, PyCharm. Proporciona funciones avanzadas como resaltado de sintaxis, autocompletado y depuración.
+
+Compilador o intérprete
+Convierte el código fuente en un formato ejecutable por la máquina o lo interpreta línea por línea. Ejemplo: javac para Java, node para JavaScript, python para Python.
+
+Sistema de control de versiones
+Permite gestionar cambios en el código y colaborar en equipo. Ejemplo: Git, GitHub, GitLab.
+
+Gestor de dependencias y paquetes
+Facilita la instalación y gestión de bibliotecas externas. Ejemplo: Maven (Java), npm (JavaScript), pip (Python).
+
+Entorno de ejecución
+Espacio donde el código se ejecuta y prueba. Puede ser un servidor local, un contenedor Docker o un entorno en la nube.
+
+Depuradores y herramientas de pruebas
+Ayudan a detectar y corregir errores en el código. Ejemplo: JUnit (Java), Jest (JavaScript), PyTest (Python).
+
+Los entornos de desarrollo varían según el lenguaje de programación y el tipo de aplicación que se esté desarrollando. Un buen entorno de desarrollo mejora la calidad del software y agiliza el proceso de programación.
 ---
 
 ## 🔥 Lenguajes de Programación  
