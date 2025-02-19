@@ -6,7 +6,7 @@
 
 ## 🔥 Lenguajes de Programación  
 
-### ☕ [Java]  (Java.md) 
+### ☕ [Java]  (Java) 
 - Compilado y orientado a objetos  
 - Plataforma independiente gracias a la JVM  
 - Frameworks populares: Spring, Hibernate  
