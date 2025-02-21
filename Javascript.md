@@ -49,7 +49,61 @@ JavaScript era tan útil que John Resig creó la librería jQuery, que nos permi
 
 
 ## Características  
-JavaScript es un lenguaje de programación de alto nivel, interpretado y orientado a objetos...
+![image](https://github.com/user-attachments/assets/2c0c4756-9b7f-4085-83e4-342bf82122d4)
+
+Las siguientes características son comunes a todas las implementaciones que se ajustan al estándar ECMAScript, a menos que se especifique explícitamente en caso contrario.
+
+✨ **Imperativo y estructurado**  
+JavaScript es compatible con gran parte de la estructura de programación de C (por ejemplo, sentencias if, bucles for, sentencias switch, etc.). Con una salvedad: en C, el ámbito de las variables alcanza al bloque en el cual fueron definidas; sin embargo, JavaScript no es compatible con esto, puesto que el ámbito de las variables es el de la función en la cual fueron declaradas. Esto cambia con la versión de ECMAScript 2015, que añade compatibilidad con block scoping por medio de la palabra clave `let`. Como en C, JavaScript hace distinción entre expresiones y sentencias. Una diferencia sintáctica con respecto a C es la inserción automática de punto y coma; es decir, en JavaScript los puntos y coma que finalizan una sentencia pueden ser omitidos.
+
+✨ **Dinámicos**  
+**Tipado dinámico**  
+Como en la mayoría de lenguajes de scripting, el tipo está asociado al valor, no a la variable. Por ejemplo, una variable `x` en un momento dado puede estar ligada a un número y más adelante, religada a una cadena. JavaScript es compatible con varias formas de comprobar el tipo de un objeto, incluyendo duck typing. Una forma de saberlo es por medio de la palabra clave `typeof`.
+
+✨ **Objetual**  
+JavaScript está formado casi en su totalidad por objetos. Los objetos en JavaScript son arrays asociativos, mejorados con la inclusión de prototipos. Los nombres de las propiedades de los objetos son claves de tipo cadena: `obj.x = 10` y `obj['x'] = 10` son equivalentes, siendo azúcar sintáctico la notación con punto. Las propiedades y sus valores pueden ser creados, cambiados o eliminados en tiempo de ejecución. La mayoría de propiedades de un objeto (y aquellas que son incluidas por la cadena de la herencia prototípica) pueden ser enumeradas por medio de la instrucción de bucle `for... in`. JavaScript tiene un pequeño número de objetos predefinidos como son `Function` y `Date`.
+
+✨ **Evaluación en tiempo de ejecución**  
+JavaScript incluye la función `eval`, que permite evaluar expresiones expresadas como cadenas en tiempo de ejecución. Por ello se recomienda que `eval` sea utilizado con precaución y que se opte por utilizar la función `JSON.parse()` en la medida de lo posible, pues puede resultar mucho más segura.
+
+✨ **Funcional**  
+**Funciones de primera clase**  
+A las funciones se les suele llamar ciudadanos de primera clase; son objetos en sí mismos. Como tal, poseen propiedades y métodos, como `.call()` y `.bind()`. Una función anidada es una función definida dentro de otra. Esta es creada cada vez que la función externa es invocada. Además, cada función creada forma una clausura; es el resultado de evaluar un ámbito conteniendo en una o más variables dependientes de otro ámbito externo, incluyendo constantes, variables locales y argumentos de la función externa llamante. El resultado de la evaluación de dicha clausura forma parte del estado interno de cada objeto función, incluso después de que la función exterior concluya su evaluación.
+
+✨ **Prototípico**  
+**Prototipos**  
+JavaScript usa prototipos en vez de clases para el uso de herencia. Es posible emular muchas de las características que proporcionan las clases en lenguajes orientados a objetos tradicionales por medio de prototipos en JavaScript.  
+**Funciones como constructores de objetos**  
+Las funciones también se comportan como constructores. Prefijar una llamada a la función con la palabra clave `new` crea una nueva instancia de un prototipo, que heredan propiedades y métodos del constructor (incluidas las propiedades del prototipo de `Object`). ECMAScript 5 ofrece el método `Object.create`, permitiendo la creación explícita de una instancia sin tener que heredar automáticamente del prototipo de `Object`. La propiedad `prototype` del constructor determina el objeto usado para el prototipo interno de los nuevos objetos creados. Se pueden añadir nuevos métodos modificando el prototipo del objeto usado como constructor. Constructores predefinidos en JavaScript, como `Array` u `Object`, también tienen prototipos que pueden ser modificados. Aunque esto sea posible, se considera una mala práctica modificar el prototipo de `Object`.
+
+✨ **Otras características**  
+**Entorno de ejecución**  
+JavaScript normalmente depende del entorno en el que se ejecute (por ejemplo, en un navegador web) para ofrecer objetos y métodos por los que los scripts pueden interactuar con el "mundo exterior". De hecho, depende del entorno para ser capaz de proporcionar la capacidad de incluir o importar scripts (por ejemplo, en HTML por medio del tag `<script>`). Esto no es una característica del lenguaje, pero es común en la mayoría de las implementaciones de JavaScript.
+
+**Funciones variádicas**  
+Un número indefinido de parámetros pueden ser pasados a la función. La función puede acceder a ellos a través de los parámetros o también a través del objeto local `arguments`. Las funciones variádicas también pueden ser creadas usando el método `.apply()`.
+
+**Funciones como métodos**  
+A diferencia de muchos lenguajes orientados a objetos, no hay distinción entre la definición de función y la definición de método. Más bien, la distinción se produce durante la llamada a la función; una función puede ser llamada como un método. Cuando una función es llamada como un método de un objeto, la palabra clave `this`, que es una variable local a la función, representa al objeto que invocó dicha función.
+
+**Arrays y la definición literal de objetos**  
+Al igual que muchos lenguajes de script, arrays y objetos (arrays asociativos en otros idiomas) pueden ser creados con una sintaxis abreviada. De hecho, estos literales forman la base del formato de datos JSON.
+
+**Expresiones regulares**  
+JavaScript también es compatible con expresiones regulares de una manera similar a Perl, que proporcionan una sintaxis concisa y poderosa para la manipulación de texto que es más sofisticada que las funciones incorporadas a los objetos de tipo `string`.
+
+**Extensiones específicas del fabricante**  
+JavaScript se encuentra oficialmente bajo la organización de Mozilla Foundation, y periódicamente se añaden nuevas características del lenguaje. Sin embargo, solo algunos motores JavaScript son compatibles con estas características:
+- Las propiedades `get` y `set`.
+- Cláusulas `catch` condicionales.
+- Protocolo iterador adoptado de Python.
+- Corrutinas también adoptadas de Python.
+- Generación de listas y expresiones por comprensión también adoptadas de Python.
+- Establecer el ámbito a bloque a través de la palabra clave `let`.
+- Desestructuración de arrays y objetos.
+- Expresiones concretas en funciones (`function(args) expr`).
+- ECMAScript para XML (E4X).
+
 
 ## Utilidades  
 JavaScript se utiliza para crear páginas web interactivas y dinámicas, permitiendo a los desarrolladores...
