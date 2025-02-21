@@ -215,8 +215,71 @@ JSFiddle es una plataforma en línea que permite a los desarrolladores escribir 
 
 
 ## Frameworks  
-Los frameworks más populares de JavaScript incluyen React, Angular y Vue.js, que permiten a los desarrolladores construir aplicaciones web de manera más eficiente...
+## Principales Frameworks de JavaScript
+
+### 1. Angular
+![Angular](https://angular.io/assets/images/logos/angular/angular.svg)
+[Visitar sitio oficial](https://angular.io/)
+
+Gestado por Google, Angular es uno de los frameworks de JS más potentes, ideal para crear sitios web de una sola página con elementos interactivos. Permite actualizaciones en tiempo real desde diferentes dispositivos, asegurando que cualquier cambio se refleje simultáneamente en la web y en la aplicación. **Licencia gratuita.**
+
+---
+
+### 2. React
+![React](https://reactjs.org/logo-og.png)
+[Visitar sitio oficial](https://reactjs.org/)
+
+React, desarrollado por Facebook, no es un framework en sí, sino una biblioteca que facilita la creación de aplicaciones web intuitivas. Ofrece un marco de trabajo versátil y robusto. Aplicaciones como Facebook e Instagram están hechas con React. **Licencia gratuita.**
+
+---
+
+### 3. Vue.js
+![Vue.js](https://vuejs.org/images/logo.png)
+[Visitar sitio oficial](https://vuejs.org/)
+
+Vue.js se destaca por su interfaz de programación simple, permitiendo el desarrollo de elementos dinámicos sofisticados. Los programadores pueden seleccionar los módulos que les interesan y descartar otros. Nintendo utiliza Vue en varios de sus sitios web oficiales. **Licencia gratuita.**
+
+---
+
+### 4. Ember
+![Ember](https://emberjs.com/images/logo.png)
+[Visitar sitio oficial](https://emberjs.com/)
+
+Ember ha ganado popularidad desde su lanzamiento en 2015 por su versatilidad. Ofrece enlace de datos bidireccional, permitiendo actualizaciones en tiempo real desde diferentes dispositivos. Se utiliza en sitios como LinkedIn y en la aplicación de música de Apple. **Licencia gratuita.**
+
+---
+
+### 5. Node.js
+![Node.js](https://nodejs.org/static/images/logo.svg)
+[Visitar sitio oficial](https://nodejs.org/)
+
+Node.js se ejecuta del lado del servidor y facilita la creación de aplicaciones escalables. Es ideal para aplicaciones con alto tráfico en tiempo real. Netflix, PayPal y Uber han utilizado Node.js en su desarrollo. **Licencia gratuita.**
+
+---
+
+### 6. Meteor
+![Meteor](https://www.meteor.com/images/og_image.png)
+[Visitar sitio oficial](https://www.meteor.com/)
+
+Meteor es un framework orientado a la generación de aplicaciones web en tiempo real y está basado en eventos. Actúa como un intermediario entre la base de datos y la interfaz de usuario, sincronizando ambas partes. Es gratuito y de código abierto, ideal para crear prototipos rápidamente. **Licencia gratuita.**
+
 
 ## Curiosidades  
-- JavaScript fue originalmente llamado Mocha, luego fue renombrado a LiveScript y finalmente a JavaScript.
-- A pesar de su nombre, JavaScript no tiene relación directa con Java...
+## Datos Interesantes sobre JavaScript (ECMAScript)
+
+- **Nombre Real:** Aunque comúnmente se le llama "JavaScript", su nombre oficial es **ECMAScript**. "JavaScript" es una marca registrada por Sun Microsystems y se utiliza para referirse a las implementaciones de ECMAScript.
+
+- **Creación:** JavaScript fue creado en **1995** por el programador **Brendan Eich** en tan solo **10 días**. Su diseño se inspiró en varios lenguajes, incluyendo **Java, Perl, Scheme, HyperTalk, Self** y **AWK**.
+
+- **Propósito Original:** El lenguaje fue desarrollado para interactuar de manera ágil con los elementos del **DOM** y realizar animaciones, complementando así las funcionalidades ofrecidas por **Java**.
+
+- **Palabra Reservada:** "undefined" no es una palabra reservada en JavaScript. Por lo tanto, se puede redefinir. En cambio, "null" representa la ausencia total de valor, y en JavaScript, es considerado un objeto.
+
+- **Igualdad Estricta:** La igualdad estricta **"==="** fue introducida en **1999**. Antes de esto, no había una manera directa de diferenciar entre un número y un string que tuvieran el mismo valor.
+
+- **Tipado Estricto:** Se planeaba implementar el tipado estricto en **ECMAScript 4**, que ahora se puede encontrar en **TypeScript**.
+
+- **NaN:** Aunque "NaN" significa "not a number", su tipo (`typeof`) es **'Number'**.
+
+- **Ejecutando en un Solo Hilo:** JavaScript es un lenguaje de programación de **un solo hilo**, lo que significa que los accesos a distintos orígenes se realizan de forma secuencial. No se puede procesar información en paralelo, lo que limita la mejora del rendimiento al acceder a múltiples orígenes.
+
