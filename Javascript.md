@@ -24,10 +24,9 @@
 
 
 
-## Historia  
+## Historia de JavaScript
 ![image](https://github.com/user-attachments/assets/07927155-056e-4fea-9c58-5ab03ad67362)
 
-## Historia de JavaScript
 
 El origen de JavaScript surge a partir de un navegador que actualmente no existe: NetScape. 
   
@@ -118,7 +117,7 @@ Existen numerosos **IDE de JavaScript** que ofrecen características como la **f
 
 ## IDEs Populares para JavaScript
 
-### 1. Visual Studio Code
+ 1. Visual Studio Code
 ![Visual Studio Code](https://code.visualstudio.com/assets/favicon.ico)
 [Visitar sitio oficial](https://code.visualstudio.com/)
 
@@ -126,7 +125,7 @@ Visual Studio Code es un editor de código fuente que ofrece soporte para múlti
 
 ---
 
-### 2. WebStorm
+ 2. WebStorm
 ![WebStorm](https://www.jetbrains.com/webstorm/favicon.ico)
 [Visitar sitio oficial](https://www.jetbrains.com/webstorm/)
 
@@ -134,7 +133,7 @@ WebStorm es un IDE potente para JavaScript y TypeScript que proporciona herramie
 
 ---
 
-### 3. Sublime Text
+ 3. Sublime Text
 ![Sublime Text](https://www.sublimetext.com/images/favicon.ico)
 [Visitar sitio oficial](https://www.sublimetext.com/)
 
@@ -142,7 +141,7 @@ Sublime Text es un editor de texto sofisticado para código, marcado y prosa. Ti
 
 ---
 
-### 4. Atom
+ 4. Atom
 ![Atom](https://atom.io/favicon.ico)
 [Visitar sitio oficial](https://atom.io/)
 
@@ -150,7 +149,7 @@ Atom es un editor de texto de código abierto que permite la personalización a 
 
 ---
 
-### 5. Eclipse
+ 5. Eclipse
 ![Eclipse](https://www.eclipse.org/favicon.ico)
 [Visitar sitio oficial](https://www.eclipse.org/)
 
@@ -158,7 +157,7 @@ Eclipse es un IDE extensible que se puede utilizar para desarrollar aplicaciones
 
 ---
 
-### 6. Brackets
+ 6. Brackets
 ![Brackets](http://brackets.io/favicon.ico)
 [Visitar sitio oficial](http://brackets.io/)
 
@@ -166,7 +165,7 @@ Brackets es un editor de código fuente enfocado en el desarrollo web, que propo
 
 ---
 
-### 7. NetBeans
+ 7. NetBeans
 ![NetBeans](https://netbeans.apache.org/images/favicon.ico)
 [Visitar sitio oficial](https://netbeans.apache.org/)
 
@@ -174,7 +173,7 @@ NetBeans es un IDE popular para el desarrollo de aplicaciones en Java, pero tamb
 
 ---
 
-### 8. IntelliJ IDEA
+ 8. IntelliJ IDEA
 ![IntelliJ IDEA](https://www.jetbrains.com/idea/favicon.ico)
 [Visitar sitio oficial](https://www.jetbrains.com/idea/)
 
@@ -182,7 +181,7 @@ IntelliJ IDEA es un IDE avanzado para el desarrollo en Java, pero también ofrec
 
 ---
 
-### 9. Notepad++
+ 9. Notepad++
 ![Notepad++](https://notepad-plus-plus.org/images/logo.png)
 [Visitar sitio oficial](https://notepad-plus-plus.org/)
 
@@ -190,7 +189,7 @@ Notepad++ es un editor de texto gratuito que admite varios lenguajes de programa
 
 ---
 
-### 10. Repl.it
+ 10. Repl.it
 ![Repl.it](https://replit.com/favicon.ico)
 [Visitar sitio oficial](https://replit.com/)
 
@@ -198,7 +197,7 @@ Repl.it es un entorno de programación en línea que permite a los usuarios escr
 
 ---
 
-### 11. CodePen
+ 11. CodePen
 ![CodePen](https://codepen.io/favicon.ico)
 [Visitar sitio oficial](https://codepen.io/)
 
@@ -206,7 +205,7 @@ CodePen es un entorno de desarrollo social para escribir y compartir código HTM
 
 ---
 
-### 12. JSFiddle
+ 12. JSFiddle
 ![JSFiddle](https://jsfiddle.net/favicon.ico)
 [Visitar sitio oficial](https://jsfiddle.net/)
 
@@ -215,9 +214,9 @@ JSFiddle es una plataforma en línea que permite a los desarrolladores escribir 
 
 
 ## Frameworks  
-## Principales Frameworks de JavaScript
+ Principales Frameworks de JavaScript
 
-### 1. Angular
+ 1. Angular
 ![Angular](https://angular.io/assets/images/logos/angular/angular.svg)
 [Visitar sitio oficial](https://angular.io/)
 
@@ -225,7 +224,7 @@ Gestado por Google, Angular es uno de los frameworks de JS más potentes, ideal 
 
 ---
 
-### 2. React
+ 2. React
 ![React](https://reactjs.org/logo-og.png)
 [Visitar sitio oficial](https://reactjs.org/)
 
@@ -233,7 +232,7 @@ React, desarrollado por Facebook, no es un framework en sí, sino una biblioteca
 
 ---
 
-### 3. Vue.js
+ 3. Vue.js
 ![Vue.js](https://vuejs.org/images/logo.png)
 [Visitar sitio oficial](https://vuejs.org/)
 
@@ -241,7 +240,7 @@ Vue.js se destaca por su interfaz de programación simple, permitiendo el desarr
 
 ---
 
-### 4. Ember
+ 4. Ember
 ![Ember](https://emberjs.com/images/logo.png)
 [Visitar sitio oficial](https://emberjs.com/)
 
@@ -249,7 +248,7 @@ Ember ha ganado popularidad desde su lanzamiento en 2015 por su versatilidad. Of
 
 ---
 
-### 5. Node.js
+ 5. Node.js
 ![Node.js](https://nodejs.org/static/images/logo.svg)
 [Visitar sitio oficial](https://nodejs.org/)
 
@@ -257,7 +256,7 @@ Node.js se ejecuta del lado del servidor y facilita la creación de aplicaciones
 
 ---
 
-### 6. Meteor
+ 6. Meteor
 ![Meteor](https://www.meteor.com/images/og_image.png)
 [Visitar sitio oficial](https://www.meteor.com/)
 
@@ -265,7 +264,7 @@ Meteor es un framework orientado a la generación de aplicaciones web en tiempo 
 
 
 ## Curiosidades  
-## Datos Interesantes sobre JavaScript (ECMAScript)
+ Datos Interesantes sobre JavaScript (ECMAScript)
 
 - **Nombre Real:** Aunque comúnmente se le llama "JavaScript", su nombre oficial es **ECMAScript**. "JavaScript" es una marca registrada por Sun Microsystems y se utiliza para referirse a las implementaciones de ECMAScript.
 
