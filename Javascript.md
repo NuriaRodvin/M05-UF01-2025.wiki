@@ -10,7 +10,18 @@
 - [Curiosidades](#curiosidades)  
 
 ## ¿Qué es?  
-JavaScript, abreviado comúnmente JS, es un lenguaje de programación...
+![image](https://github.com/user-attachments/assets/9f62ca3f-11e9-464d-9974-abbb120e2265)
+
+	Javascript, abreviado comúnmente JS.
+	Es un lenguaje de programación.
+	Es el único que entienden de forma nativa los navegadores. 
+	Es un lenguaje que los desarrolladores utilizan para hacer páginas web interactivas, para mejorar la experiencia del usuario, desde la actualización de redes sociales hasta la creación de gráficos interactivos en el navegador
+	Es un lenguaje de programación interpretado, dialecto del estándar ECMAScript. 
+	Basado en prototipos, imperativo, débilmente tipado y dinámico.
+	Es de alto nivel, interpretado y orientado a objetos.
+	Tradicionalmente se venía utilizando en páginas web HTML para realizar operaciones y únicamente en el marco de la aplicación cliente, sin acceso a funciones del servidor.
+	Junto al HTML y a CSS, es una de las tres tecnologías esenciales en la producción mundial webs: la mayoría de los sitios web la emplean y es compatible con todos los navegadores modernos sin necesidad de plug-ins
+
 
 ## Historia  
 JavaScript fue creado en 1995 por Brendan Eich mientras trabajaba en Netscape...
