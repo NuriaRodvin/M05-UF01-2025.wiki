@@ -47,15 +47,36 @@ Los entornos de desarrollo varían según el lenguaje de programación y el tipo
 ---
 
 ## 📂 Contenido de la Wiki  (Contenido-de-la-Wiki)
-📌 Introducción a entornos de desarrollo  
-📌 Lenguajes de programación: Java, Javascript y Python
-📌 ¿Que es?  
-📌 Historia
-📌 Caracteristicas
-📌 Utilidades
-📌 IDEs  
-📌 Frameworks
-📌 Curiosidades
+## 📂 Contenido de la Wiki  
+
+### 📌 [Introducción a entornos de desarrollo](#introducción-a-entornos-de-desarrollo)  
+
+### 📌 Lenguajes de programación  
+- [Java](#java)  
+  - [¿Qué es?](#qué-es-java)  
+  - [Historia](#historia-de-java)  
+  - [Características](#características-de-java)  
+  - [Utilidades](#utilidades-de-java)  
+  - [IDEs](#ides-para-java)  
+  - [Frameworks](#frameworks-de-java)  
+  - [Curiosidades](#curiosidades-de-java)  
+- [JavaScript](#javascript)  
+  - [¿Qué es?](#qué-es-javascript)  
+  - [Historia](#historia-de-javascript)  
+  - [Características](#características-de-javascript)  
+  - [Utilidades](#utilidades-de-javascript)  
+  - [IDEs](#ides-para-javascript)  
+  - [Frameworks](#frameworks-de-javascript)  
+  - [Curiosidades](#curiosidades-de-javascript)  
+- [Python](#python)  
+  - [¿Qué es?](#qué-es-python)  
+  - [Historia](#historia-de-python)  
+  - [Características](#características-de-python)  
+  - [Utilidades](#utilidades-de-python)  
+  - [IDEs](#ides-para-python)  
+  - [Frameworks](#frameworks-de-python)  
+  - [Curiosidades](#curiosidades-de-python)  
+
 
 🔗 **Explora cada sección en la barra lateral**  
 
