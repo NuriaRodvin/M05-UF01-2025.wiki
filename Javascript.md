@@ -29,7 +29,8 @@
 
 ## Historia de JavaScript
 
-El origen de JavaScript surge a partir de un navegador que actualmente no existe: NetScape. ♣️  
+El origen de JavaScript surge a partir de un navegador que actualmente no existe: NetScape. 
+  
 ♣️ 1995 ♣️  
 Netscape se dio cuenta de que, cuando tenía algún documento HTML, no podía interactuar con lo que hacía el usuario. Es decir, lo único que podía hacer el navegador era esperar a recibir unos datos y luego enviarlos, a modo de formulario. Además, podía darle ciertos aspectos de diseño, como el alto y ancho, pero con muy poca versatilidad.  
 Entonces, fue Brendan Eich, un ingeniero de Netscape Communications, quien desarrolló JavaScript para Netscape. Originalmente se llamaba Mocha, pero luego fue renombrado a LiveScript y finalmente a JavaScript para aprovechar la popularidad de Java.  
