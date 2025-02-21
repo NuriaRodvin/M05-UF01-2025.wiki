@@ -45,6 +45,7 @@ Douglas Crockford inventó el documento JSON, una forma de estandarizar objetos 
 Gmail empezó a utilizar JavaScript e incorporó AJAX masivamente para hacer sus procesos más eficaces.  
 ♣️ 2006 ♣️  
 JavaScript era tan útil que John Resig creó la librería jQuery, que nos permite reducir la complejidad de la sintaxis de JavaScript.  
+![image](https://github.com/user-attachments/assets/49c8a0f0-5db5-476c-9587-9d7d6df5e58b)
 
 
 ## Características  
