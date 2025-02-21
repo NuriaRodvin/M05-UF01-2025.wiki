@@ -115,7 +115,7 @@ JavaScript es el **lenguaje de secuencias de comandos del lado del cliente** má
 
 Existen numerosos **IDE de JavaScript** que ofrecen características como la **finalización de código inteligente** y la **validación de errores en tiempo real**. Estas herramientas cuentan con un **verificador y depurador de sintaxis**, lo que permite desarrollar rápidamente aplicaciones JavaScript.
 
-## IDEs Populares para JavaScript
+ IDEs Populares para JavaScript
 
  1. Visual Studio Code
 ![Visual Studio Code](https://code.visualstudio.com/assets/favicon.ico)
