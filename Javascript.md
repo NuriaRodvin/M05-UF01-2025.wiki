@@ -106,10 +106,113 @@ JavaScript se encuentra oficialmente bajo la organización de Mozilla Foundation
 
 
 ## Utilidades  
-JavaScript se utiliza para crear páginas web interactivas y dinámicas, permitiendo a los desarrolladores...
+![image](https://github.com/user-attachments/assets/ae3459d8-f970-4582-a8dd-2e4bc52652b8)
 
 ## IDEs  
-Existen varios entornos de desarrollo integrado (IDEs) que los desarrolladores pueden usar para programar en JavaScript, tales como...
+
+Una de las mejores cosas de JavaScript y de otros lenguajes de script es que **puedes usar cualquier editor de texto** para escribir tu código, siendo incluso suficiente utilizar **Notepad++**.
+
+JavaScript es el **lenguaje de secuencias de comandos del lado del cliente** más popular y es **compatible con todos los navegadores**. Este lenguaje se utiliza para **mejorar la interacción del usuario** con la página web, ofreciendo una experiencia más dinámica y atractiva.
+
+Existen numerosos **IDE de JavaScript** que ofrecen características como la **finalización de código inteligente** y la **validación de errores en tiempo real**. Estas herramientas cuentan con un **verificador y depurador de sintaxis**, lo que permite desarrollar rápidamente aplicaciones JavaScript.
+
+## IDEs Populares para JavaScript
+
+### 1. Visual Studio Code
+![Visual Studio Code](https://code.visualstudio.com/assets/favicon.ico)
+[Visitar sitio oficial](https://code.visualstudio.com/)
+
+Visual Studio Code es un editor de código fuente que ofrece soporte para múltiples lenguajes de programación, incluyendo JavaScript. Cuenta con funcionalidades como depuración integrada, resaltado de sintaxis y una amplia gama de extensiones.
+
+---
+
+### 2. WebStorm
+![WebStorm](https://www.jetbrains.com/webstorm/favicon.ico)
+[Visitar sitio oficial](https://www.jetbrains.com/webstorm/)
+
+WebStorm es un IDE potente para JavaScript y TypeScript que proporciona herramientas avanzadas para el desarrollo web. Ofrece integración con herramientas de control de versiones y frameworks populares.
+
+---
+
+### 3. Sublime Text
+![Sublime Text](https://www.sublimetext.com/images/favicon.ico)
+[Visitar sitio oficial](https://www.sublimetext.com/)
+
+Sublime Text es un editor de texto sofisticado para código, marcado y prosa. Tiene un rendimiento rápido y una interfaz minimalista, junto con características como el control de múltiples selecciones y la paleta de comandos.
+
+---
+
+### 4. Atom
+![Atom](https://atom.io/favicon.ico)
+[Visitar sitio oficial](https://atom.io/)
+
+Atom es un editor de texto de código abierto que permite la personalización a través de paquetes y temas. Ofrece una interfaz amigable y funcionalidades como la colaboración en tiempo real.
+
+---
+
+### 5. Eclipse
+![Eclipse](https://www.eclipse.org/favicon.ico)
+[Visitar sitio oficial](https://www.eclipse.org/)
+
+Eclipse es un IDE extensible que se puede utilizar para desarrollar aplicaciones en JavaScript, entre otros lenguajes. Proporciona un entorno robusto con soporte para herramientas de desarrollo.
+
+---
+
+### 6. Brackets
+![Brackets](http://brackets.io/favicon.ico)
+[Visitar sitio oficial](http://brackets.io/)
+
+Brackets es un editor de código fuente enfocado en el desarrollo web, que proporciona herramientas de edición en tiempo real y una vista previa en vivo.
+
+---
+
+### 7. NetBeans
+![NetBeans](https://netbeans.apache.org/images/favicon.ico)
+[Visitar sitio oficial](https://netbeans.apache.org/)
+
+NetBeans es un IDE popular para el desarrollo de aplicaciones en Java, pero también admite otros lenguajes, incluido JavaScript. Ofrece herramientas de desarrollo y depuración completas.
+
+---
+
+### 8. IntelliJ IDEA
+![IntelliJ IDEA](https://www.jetbrains.com/idea/favicon.ico)
+[Visitar sitio oficial](https://www.jetbrains.com/idea/)
+
+IntelliJ IDEA es un IDE avanzado para el desarrollo en Java, pero también ofrece soporte para JavaScript y otros lenguajes. Es conocido por sus potentes herramientas de refactorización.
+
+---
+
+### 9. Notepad++
+![Notepad++](https://notepad-plus-plus.org/images/logo.png)
+[Visitar sitio oficial](https://notepad-plus-plus.org/)
+
+Notepad++ es un editor de texto gratuito que admite varios lenguajes de programación. Es ligero y ofrece funciones básicas de resaltado de sintaxis y personalización.
+
+---
+
+### 10. Repl.it
+![Repl.it](https://replit.com/favicon.ico)
+[Visitar sitio oficial](https://replit.com/)
+
+Repl.it es un entorno de programación en línea que permite a los usuarios escribir, ejecutar y compartir código en varios lenguajes, incluido JavaScript, directamente desde el navegador.
+
+---
+
+### 11. CodePen
+![CodePen](https://codepen.io/favicon.ico)
+[Visitar sitio oficial](https://codepen.io/)
+
+CodePen es un entorno de desarrollo social para escribir y compartir código HTML, CSS y JavaScript. Es especialmente útil para prototipos y pruebas rápidas.
+
+---
+
+### 12. JSFiddle
+![JSFiddle](https://jsfiddle.net/favicon.ico)
+[Visitar sitio oficial](https://jsfiddle.net/)
+
+JSFiddle es una plataforma en línea que permite a los desarrolladores escribir y compartir código JavaScript, HTML y CSS en un entorno fácil de usar. Ideal para experimentar y colaborar en proyectos.
+
+
 
 ## Frameworks  
 Los frameworks más populares de JavaScript incluyen React, Angular y Vue.js, que permiten a los desarrolladores construir aplicaciones web de manera más eficiente...
