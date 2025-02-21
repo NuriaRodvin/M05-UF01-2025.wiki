@@ -13,6 +13,7 @@
 ![image](https://github.com/user-attachments/assets/9f62ca3f-11e9-464d-9974-abbb120e2265)
 
 	Javascript, abreviado comúnmente JS.
+
 	Es un lenguaje de programación.
 	Es el único que entienden de forma nativa los navegadores. 
 	Es un lenguaje que los desarrolladores utilizan para hacer páginas web interactivas, para mejorar la experiencia del usuario, desde la actualización de redes sociales hasta la creación de gráficos interactivos en el navegador
