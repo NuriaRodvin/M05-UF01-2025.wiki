@@ -453,8 +453,8 @@ En el **2012**, **Oracle** y **Google** se enfrentaron judicialmente, pues Oracl
  Java y JavaScript
 Muchos piensan que **Java** y **JavaScript** son lo mismo o que están relacionados. Si bien JavaScript recibió ese nombre por razones de marketing debido al crecimiento de Java, estos lenguajes son diferentes desde su creador hasta su uso y sintaxis.
 
-## Ejemplos de codigo
+#Ejemplo de codigos
 
-[Ejemplos codigos JVA](Ejemplos de codigos JAVA)
+[Ejemplo de codigos JVA](Ejemplos de codigos JAVA)
 
 [🏠 Volver a Inicio](Home)
