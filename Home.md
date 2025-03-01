@@ -45,6 +45,8 @@ Los entornos de desarrollo varían según el lenguaje de programación y el tipo
 - Usado en desarrollo web, ciencia de datos e inteligencia artificial  
 - Frameworks populares: Django, Flask  
 
+### [Kotlin](Kotlin)  
+
 ---
 
 ## 📂 Contenido de la Wiki  
