@@ -73,4 +73,4 @@ Los entornos de desarrollo varían según el lenguaje de programación y el tipo
 
 ---
 
-✍️ *Autor: Nuria Rodríguez y Ariadna*
+✍️ *Autor: Nuria Rodríguez, Ariadna Perez y Alice Aliaga Moreno*
