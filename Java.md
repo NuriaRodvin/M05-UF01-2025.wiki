@@ -10,7 +10,6 @@
 
 ## ¿Qué es? 
 
-
 Java es un lenguaje de programación ampliamente utilizado para desarrollar aplicaciones web, móviles y empresariales. Durante más de dos décadas, ha sido una opción popular entre los desarrolladores, con millones de aplicaciones en uso en la actualidad.
 
 Es un lenguaje **multiplataforma, orientado a objetos y centrado en la red**, lo que permite crear software rápido, seguro y confiable para una variedad de propósitos, desde aplicaciones móviles hasta sistemas de macrodatos y tecnologías del servidor.
@@ -21,20 +20,20 @@ Es un lenguaje **multiplataforma, orientado a objetos y centrado en la red**, lo
 
 Java es un lenguaje versátil y de uso gratuito que se emplea en múltiples áreas del desarrollo de software:
 
- 🎮 Desarrollo de videojuegos
+ 🎮 Desarrollo de videojuegos  
 Se usa en la creación de videojuegos para computadoras y dispositivos móviles, incluso en juegos modernos con **machine learning** o **realidad virtual**.
 
- ☁️ Computación en la nube
+ ☁️ Computación en la nube  
 Gracias a su capacidad **Write Once, Run Anywhere (WORA)**, Java es ideal para aplicaciones descentralizadas en la nube, ya que se ejecuta en múltiples plataformas sin modificaciones.
 
- 📊 Macrodatos (Big Data)
+ 📊 Macrodatos (Big Data)  
 Java se emplea en motores de procesamiento de datos para gestionar conjuntos de datos complejos en tiempo real.
 
- 🤖 Inteligencia artificial (IA)
+ 🤖 Inteligencia artificial (IA)  
 Su estabilidad y velocidad lo hacen perfecto para aplicaciones de IA como **procesamiento de lenguaje natural (NLP)** y **aprendizaje profundo (Deep Learning)**.
 
- 🌍 Internet de las cosas (IoT)
-Java permite programar sensores y hardware en dispositivos de periferia conectados a la red.
+ 🌍 Internet de las cosas (IoT)  
+Java permite programar sensores y hardware en dispositivos de periferia conectados a la red.  
 ![image](https://github.com/user-attachments/assets/2f9b272a-3608-47d8-b287-484347ef8c47)
 
 ---
@@ -73,8 +72,6 @@ Define la sintaxis y las funcionalidades disponibles para los desarrolladores.
 2️⃣ **Java Virtual Machine (JVM)**  
 Traduce el código Java en instrucciones comprensibles por el hardware, permitiendo su ejecución en diferentes plataformas.
 
-
-
 ## Historia
 
 🏛️ Historia de Java
@@ -99,15 +96,15 @@ La próxima versión, Java 22, está programada para marzo de 2024.
 
 🔮 Futuro de Java: 5 tendencias clave
 
-1️⃣ Utilidad fundamentalJava sigue siendo clave para resolver problemas en entornos empresariales altamente interconectados.
+1️⃣ Utilidad fundamental: Java sigue siendo clave para resolver problemas en entornos empresariales altamente interconectados.
 
-2️⃣ El mercado chinoEl 99% de los usuarios en China usa Internet en dispositivos móviles, muchos de los cuales dependen de Java.
+2️⃣ El mercado chino: El 99% de los usuarios en China usa Internet en dispositivos móviles, muchos de los cuales dependen de Java.
 
-3️⃣ Compatibilidad con la nubeTodos los principales proveedores de computación en la nube ofrecen SDKs en Java para gestionar ciclos de vida de recursos.
+3️⃣ Compatibilidad con la nube: Todos los principales proveedores de computación en la nube ofrecen SDKs en Java para gestionar ciclos de vida de recursos.
 
-4️⃣ Mejoras continuasJava recibe actualizaciones cada 6 meses, ofreciendo nuevas características de forma constante.
+4️⃣ Mejoras continuas: Java recibe actualizaciones cada 6 meses, ofreciendo nuevas características de forma constante.
 
-5️⃣ Compatibilidad con versiones anterioresLas empresas confían en Java por su equilibrio entre innovación y estabilidad.
+5️⃣ Compatibilidad con versiones anteriores: Las empresas confían en Java por su equilibrio entre innovación y estabilidad.
 
 Java sigue siendo un lenguaje de referencia con un futuro prometedor en el mundo del desarrollo de software.
 
@@ -147,7 +144,6 @@ Java es un lenguaje de programación que destaca por las siguientes característ
 
 ![image](https://github.com/user-attachments/assets/e28d217e-ef2c-4971-9bf9-29080ed42faa)
 
-
 ## Utilidades
 
 🛠️ Utilidades de Java
@@ -180,14 +176,13 @@ Java es un lenguaje ampliamente utilizado en diversas áreas gracias a su versat
 
 Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene sus preferencias y lo que para uno es cómodo para otro puede resultar lo contrario. A continuación, presentamos algunos de los mejores IDEs para nuestro lenguaje favorito, Java:
 
- 1. Eclipse
-![Eclipse Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Eclipse-Logo.svg/1200px-Eclipse-Logo.svg.png)
-
+ 1. Eclipse  
+![Eclipse Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Eclipse-Logo.svg/1200px-Eclipse-Logo.svg.png)  
 **Descripción:** Eclipse es un IDE popular que destaca por su versatilidad y extensibilidad.  
 **Características:**
 - 🌟 Plantilla de código predefinida.
-- 🔍 Validación automática de sintaxis.
-- 🔄 Soporte para refactorización de código.
+- 🔍 Validación automática de errores.
+- 🌍 Soporte para múltiples lenguajes.
 - 🌐 Gestión remota de proyectos.
 - 🖱️ Interfaz fácil de usar con arrastrar y soltar.
 - ➕ Ampliable con complementos.
@@ -196,9 +191,8 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 
 ---
 
- 2. NetBeans
-![NetBeans Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Apache_NetBeans_logo.svg/1200px-Apache_NetBeans_logo.svg.png)
-
+  2. NetBeans  
+![NetBeans Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Apache_NetBeans_logo.svg/1200px-Apache_NetBeans_logo.svg.png)  
 **Descripción:** NetBeans comenzó como un proyecto académico en 1996 y ahora es un IDE completo de código abierto.  
 **Características:**
 - 🗂️ Vista clara de la estructura de clases.
@@ -212,9 +206,8 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 
 ---
 
- 3. IntelliJ IDEA
-![IntelliJ IDEA Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/IntelliJ_IDEA_Logo.svg/1200px-IntelliJ_IDEA_Logo.svg.png)
-
+ 3. IntelliJ IDEA  
+![IntelliJ IDEA Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/IntelliJ_IDEA_Logo.svg/1200px-IntelliJ_IDEA_Logo.svg.png)  
 **Descripción:** IntelliJ IDEA ofrece una integración sólida con GIT para la gestión de versiones.  
 **Características:**
 - 📊 Análisis de código fuente en todo el proyecto.
@@ -228,9 +221,8 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 
 ---
 
- 4. BlueJ
-![BlueJ Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/BlueJ_logo.svg/1200px-BlueJ_logo.svg.png)
-
+ 4. BlueJ  
+![BlueJ Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/BlueJ_logo.svg/1200px-BlueJ_logo.svg.png)  
 **Descripción:** BlueJ se enfoca en la educación y ofrece visualizaciones UML.  
 **Características:**
 - 🖥️ Interfaz sencilla y portátil.
@@ -241,9 +233,8 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 
 ---
 
- 5. Codenvy
-![Codenvy Logo](https://upload.wikimedia.org/wikipedia/en/thumb/7/79/Codenvy_logo.svg/1200px-Codenvy_logo.svg.png)
-
+ 5. Codenvy  
+![Codenvy Logo](https://upload.wikimedia.org/wikipedia/en/thumb/7/79/Codenvy_logo.svg/1200px-Codenvy_logo.svg.png)  
 **Descripción:** Codenvy es un IDE en la nube, colaborativo y flexible.  
 **Características:**
 - 🌐 Acceso a proyectos desde múltiples dispositivos.
@@ -256,9 +247,8 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 
 ---
 
- 6. jGRASP
-![jGRASP Logo](https://upload.wikimedia.org/wikipedia/en/thumb/e/e4/Jgrasp_logo.svg/1200px-Jgrasp_logo.svg.png)
-
+ 6. jGRASP  
+![jGRASP Logo](https://upload.wikimedia.org/wikipedia/en/thumb/e/e4/Jgrasp_logo.svg/1200px-Jgrasp_logo.svg.png)  
 **Descripción:** jGRASP proporciona visualizaciones de software y diagramas de estructura de control.  
 **Características:**
 - 🔧 Depurador gráfico.
@@ -270,9 +260,8 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 
 ---
 
- 7. MyEclipse
-![MyEclipse Logo](https://upload.wikimedia.org/wikipedia/en/thumb/7/79/MyEclipse_Logo.png/1200px-MyEclipse_Logo.png)
-
+ 7. MyEclipse  
+![MyEclipse Logo](https://upload.wikimedia.org/wikipedia/en/thumb/7/79/MyEclipse_Logo.png/1200px-MyEclipse_Logo.png)  
 **Descripción:** MyEclipse ofrece validación de errores en tiempo real y personalización de temas.  
 **Características:**
 - 🌈 Coloración de sintaxis.
@@ -284,9 +273,8 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 
 ---
 
- 8. Xcode
-![Xcode Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Xcode_Logo.png/1200px-Xcode_Logo.png)
-
+ 8. Xcode  
+![Xcode Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Xcode_Logo.png/1200px-Xcode_Logo.png)  
 **Descripción:** Xcode es un editor fácil de usar para escribir programas en Java, especialmente en Mac.  
 **Características:**
 - 📂 Apertura rápida de archivos.
@@ -297,9 +285,8 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 
 ---
 
- 9. SlickEdit
-![SlickEdit Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/SlickEdit_Logo.png/1200px-SlickEdit_Logo.png)
-
+ 9. SlickEdit  
+![SlickEdit Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/SlickEdit_Logo.png/1200px-SlickEdit_Logo.png)  
 **Descripción:** SlickEdit es un IDE multiplataforma que admite más de 60 lenguajes.  
 **Características:**
 - 🎨 Personalización de menús.
