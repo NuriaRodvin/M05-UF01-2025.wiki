@@ -455,6 +455,6 @@ Muchos piensan que **Java** y **JavaScript** son lo mismo o que están relaciona
 
 #Ejemplo de codigos
 
-[Ejemplo de codigos JVA](Ejemplos de codigos JAVA)
+[Ejemplos de codigos JAVA](https://github.com/NuriaRodvin/M05-UF01-2025/blob/7fd86f1fff5486e963bdf4427ece0d2b7808500d/Ejemplos%20de%20codigos%20JAVA)
 
 [🏠 Volver a Inicio](Home)
