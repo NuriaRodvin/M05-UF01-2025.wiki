@@ -192,7 +192,6 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 ---
 
   2. NetBeans  
-![NetBeans Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Apache_NetBeans_logo.svg/1200px-Apache_NetBeans_logo.svg.png)  
 **Descripción:** NetBeans comenzó como un proyecto académico en 1996 y ahora es un IDE completo de código abierto.  
 **Características:**
 - 🗂️ Vista clara de la estructura de clases.
@@ -206,8 +205,7 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 
 ---
 
- 3. IntelliJ IDEA  
-![IntelliJ IDEA Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/IntelliJ_IDEA_Logo.svg/1200px-IntelliJ_IDEA_Logo.svg.png)  
+ 3. IntelliJ IDEA    
 **Descripción:** IntelliJ IDEA ofrece una integración sólida con GIT para la gestión de versiones.  
 **Características:**
 - 📊 Análisis de código fuente en todo el proyecto.
@@ -222,7 +220,6 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 ---
 
  4. BlueJ  
-![BlueJ Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/BlueJ_logo.svg/1200px-BlueJ_logo.svg.png)  
 **Descripción:** BlueJ se enfoca en la educación y ofrece visualizaciones UML.  
 **Características:**
 - 🖥️ Interfaz sencilla y portátil.
@@ -233,8 +230,7 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 
 ---
 
- 5. Codenvy  
-![Codenvy Logo](https://upload.wikimedia.org/wikipedia/en/thumb/7/79/Codenvy_logo.svg/1200px-Codenvy_logo.svg.png)  
+ 5. Codenvy   
 **Descripción:** Codenvy es un IDE en la nube, colaborativo y flexible.  
 **Características:**
 - 🌐 Acceso a proyectos desde múltiples dispositivos.
@@ -248,7 +244,6 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 ---
 
  6. jGRASP  
-![jGRASP Logo](https://upload.wikimedia.org/wikipedia/en/thumb/e/e4/Jgrasp_logo.svg/1200px-Jgrasp_logo.svg.png)  
 **Descripción:** jGRASP proporciona visualizaciones de software y diagramas de estructura de control.  
 **Características:**
 - 🔧 Depurador gráfico.
@@ -261,7 +256,6 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 ---
 
  7. MyEclipse  
-![MyEclipse Logo](https://upload.wikimedia.org/wikipedia/en/thumb/7/79/MyEclipse_Logo.png/1200px-MyEclipse_Logo.png)  
 **Descripción:** MyEclipse ofrece validación de errores en tiempo real y personalización de temas.  
 **Características:**
 - 🌈 Coloración de sintaxis.
@@ -273,8 +267,7 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 
 ---
 
- 8. Xcode  
-![Xcode Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Xcode_Logo.png/1200px-Xcode_Logo.png)  
+ 8. Xcode   
 **Descripción:** Xcode es un editor fácil de usar para escribir programas en Java, especialmente en Mac.  
 **Características:**
 - 📂 Apertura rápida de archivos.
@@ -285,8 +278,7 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 
 ---
 
- 9. SlickEdit  
-![SlickEdit Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/SlickEdit_Logo.png/1200px-SlickEdit_Logo.png)  
+ 9. SlickEdit   
 **Descripción:** SlickEdit es un IDE multiplataforma que admite más de 60 lenguajes.  
 **Características:**
 - 🎨 Personalización de menús.
@@ -304,8 +296,6 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 Al igual que con los IDEs, elegir el mejor framework para Java depende de las preferencias y necesidades de cada desarrollador. Aquí tienes algunos de los frameworks más destacados para Java:
 
  1. Spring
-![Spring Logo](https://spring.io/images/spring-logo.svg){:width="150px"} 
-
 **Descripción:** Spring es un framework potente y flexible que se utiliza principalmente para desarrollar aplicaciones empresariales.  
 **Características:**
 - 🌱 Inversión de control (IoC) y programación orientada a aspectos (AOP).
@@ -318,8 +308,6 @@ Al igual que con los IDEs, elegir el mejor framework para Java depende de las pr
 ---
 
  2. Hibernate
-![Hibernate Logo](https://hibernate.org/images/hibernate-logo.svg){:width="150px"} 
-
 **Descripción:** Hibernate es un framework de mapeo objeto-relacional (ORM) que facilita la interacción entre aplicaciones Java y bases de datos.  
 **Características:**
 - 🔗 Simplificación del acceso a datos mediante mapeo automático de clases a tablas.
@@ -332,8 +320,6 @@ Al igual que con los IDEs, elegir el mejor framework para Java depende de las pr
 ---
 
  3. JavaServer Faces (JSF)
-![JSF Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/JavaServer_Faces_Logo.png/1200px-JavaServer_Faces_Logo.png){:width="150px"} 
-
 **Descripción:** JSF es un framework para construir interfaces de usuario basadas en componentes para aplicaciones web.  
 **Características:**
 - 🖥️ Componentes reutilizables y manejables.
@@ -346,8 +332,6 @@ Al igual que con los IDEs, elegir el mejor framework para Java depende de las pr
 ---
 
  4. Apache Struts
-![Apache Struts Logo](https://struts.apache.org/images/struts-logo.png){:width="150px"} 
-
 **Descripción:** Struts es un framework para el desarrollo de aplicaciones web basado en el patrón MVC.  
 **Características:**
 - 🚦 Soporte para validación de formularios.
@@ -360,8 +344,6 @@ Al igual que con los IDEs, elegir el mejor framework para Java depende de las pr
 ---
 
  5. Play Framework
-![Play Framework Logo](https://www.playframework.com/assets/images/play_logo.png){:width="150px"} 
-
 **Descripción:** Play es un framework reactivo que simplifica el desarrollo de aplicaciones web y móviles.  
 **Características:**
 - ⚡ Programación asíncrona y soporte para WebSockets.
@@ -374,8 +356,6 @@ Al igual que con los IDEs, elegir el mejor framework para Java depende de las pr
 ---
 
  6. Vaadin
-![Vaadin Logo](https://vaadin.com/images/vaadin-logo.svg){:width="150px"} 
-
 **Descripción:** Vaadin es un framework para construir aplicaciones web con interfaces de usuario ricas utilizando Java.  
 **Características:**
 - 🖌️ Componentes UI personalizados y reutilizables.
@@ -388,8 +368,6 @@ Al igual que con los IDEs, elegir el mejor framework para Java depende de las pr
 ---
 
  7. JHipster
-![JHipster Logo](https://www.jhipster.tech/assets/img/jhipster-logo.svg){:width="150px"} 
-
 **Descripción:** JHipster es una plataforma de desarrollo que combina Spring Boot y Angular o React para construir aplicaciones modernas.  
 **Características:**
 - ⚙️ Generación automática de código para microservicios.
@@ -402,8 +380,6 @@ Al igual que con los IDEs, elegir el mejor framework para Java depende de las pr
 ---
 
  8. Apache Camel
-![Apache Camel Logo](https://camel.apache.org/images/camel-logo.png){:width="150px"} 
-
 **Descripción:** Apache Camel es un framework de integración que permite conectar diferentes sistemas mediante patrones de integración.  
 **Características:**
 - 🔗 Enrutamiento y transformación de mensajes.
