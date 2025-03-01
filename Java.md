@@ -317,7 +317,7 @@ Recomendar el mejor IDE para trabajar no es tarea fácil. Cada programador tiene
 Al igual que con los IDEs, elegir el mejor framework para Java depende de las preferencias y necesidades de cada desarrollador. Aquí tienes algunos de los frameworks más destacados para Java:
 
  1. Spring
-![Spring Logo](https://spring.io/images/spring-logo.svg)
+![Spring Logo](https://spring.io/images/spring-logo.svg){:width="150px"} 
 
 **Descripción:** Spring es un framework potente y flexible que se utiliza principalmente para desarrollar aplicaciones empresariales.  
 **Características:**
@@ -331,7 +331,7 @@ Al igual que con los IDEs, elegir el mejor framework para Java depende de las pr
 ---
 
  2. Hibernate
-![Hibernate Logo](https://hibernate.org/images/hibernate-logo.svg)
+![Hibernate Logo](https://hibernate.org/images/hibernate-logo.svg){:width="150px"} 
 
 **Descripción:** Hibernate es un framework de mapeo objeto-relacional (ORM) que facilita la interacción entre aplicaciones Java y bases de datos.  
 **Características:**
@@ -345,7 +345,7 @@ Al igual que con los IDEs, elegir el mejor framework para Java depende de las pr
 ---
 
  3. JavaServer Faces (JSF)
-![JSF Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/JavaServer_Faces_Logo.png/1200px-JavaServer_Faces_Logo.png)
+![JSF Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/JavaServer_Faces_Logo.png/1200px-JavaServer_Faces_Logo.png){:width="150px"} 
 
 **Descripción:** JSF es un framework para construir interfaces de usuario basadas en componentes para aplicaciones web.  
 **Características:**
@@ -359,7 +359,7 @@ Al igual que con los IDEs, elegir el mejor framework para Java depende de las pr
 ---
 
  4. Apache Struts
-![Apache Struts Logo](https://struts.apache.org/images/struts-logo.png)
+![Apache Struts Logo](https://struts.apache.org/images/struts-logo.png){:width="150px"} 
 
 **Descripción:** Struts es un framework para el desarrollo de aplicaciones web basado en el patrón MVC.  
 **Características:**
@@ -373,7 +373,7 @@ Al igual que con los IDEs, elegir el mejor framework para Java depende de las pr
 ---
 
  5. Play Framework
-![Play Framework Logo](https://www.playframework.com/assets/images/play_logo.png)
+![Play Framework Logo](https://www.playframework.com/assets/images/play_logo.png){:width="150px"} 
 
 **Descripción:** Play es un framework reactivo que simplifica el desarrollo de aplicaciones web y móviles.  
 **Características:**
@@ -387,7 +387,7 @@ Al igual que con los IDEs, elegir el mejor framework para Java depende de las pr
 ---
 
  6. Vaadin
-![Vaadin Logo](https://vaadin.com/images/vaadin-logo.svg)
+![Vaadin Logo](https://vaadin.com/images/vaadin-logo.svg){:width="150px"} 
 
 **Descripción:** Vaadin es un framework para construir aplicaciones web con interfaces de usuario ricas utilizando Java.  
 **Características:**
@@ -401,7 +401,7 @@ Al igual que con los IDEs, elegir el mejor framework para Java depende de las pr
 ---
 
  7. JHipster
-![JHipster Logo](https://www.jhipster.tech/assets/img/jhipster-logo.svg)
+![JHipster Logo](https://www.jhipster.tech/assets/img/jhipster-logo.svg){:width="150px"} 
 
 **Descripción:** JHipster es una plataforma de desarrollo que combina Spring Boot y Angular o React para construir aplicaciones modernas.  
 **Características:**
@@ -415,7 +415,7 @@ Al igual que con los IDEs, elegir el mejor framework para Java depende de las pr
 ---
 
  8. Apache Camel
-![Apache Camel Logo](https://camel.apache.org/images/camel-logo.png)
+![Apache Camel Logo](https://camel.apache.org/images/camel-logo.png){:width="150px"} 
 
 **Descripción:** Apache Camel es un framework de integración que permite conectar diferentes sistemas mediante patrones de integración.  
 **Características:**
