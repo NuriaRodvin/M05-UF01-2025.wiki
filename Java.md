@@ -420,4 +420,8 @@ Muchos piensan que **Java** y **JavaScript** son lo mismo o que están relaciona
 
 [Ejemplos de codigos JAVA](https://github.com/NuriaRodvin/M05-UF01-2025/blob/7fd86f1fff5486e963bdf4427ece0d2b7808500d/Ejemplos%20de%20codigos%20JAVA)
 
+---
+
+✍️ *Autor: Nuria Rodríguez, Ariadna Perez y Alice Aliaga Moreno*
+
 [🏠 Volver a Inicio](Home)
