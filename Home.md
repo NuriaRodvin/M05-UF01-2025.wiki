@@ -45,7 +45,11 @@ Los entornos de desarrollo varían según el lenguaje de programación y el tipo
 - Usado en desarrollo web, ciencia de datos e inteligencia artificial  
 - Frameworks populares: Django, Flask  
 
-### 🅺 [Kotlin](Kotlin)  
+### 🅺 [Kotlin](Kotlin) 
+- Lenguaje moderno y conciso.
+- 100% interoperable con Java.
+- Usado principalmente para el desarrollo de aplicaciones móviles Android.
+- Frameworks populares: Ktor, Spring Boot. 
 
 ---
 
