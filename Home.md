@@ -25,6 +25,7 @@ Depuradores y herramientas de pruebas
 Ayudan a detectar y corregir errores en el código. Ejemplo: JUnit (Java), Jest (JavaScript), PyTest (Python).
 
 Los entornos de desarrollo varían según el lenguaje de programación y el tipo de aplicación que se esté desarrollando. Un buen entorno de desarrollo mejora la calidad del software y agiliza el proceso de programación.
+
 ---
 
 ## 🔥 Lenguajes de Programación  
