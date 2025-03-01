@@ -8,6 +8,7 @@
 - [IDEs](#ides)  
 - [Frameworks](#frameworks)  
 - [Curiosidades](#curiosidades)  
+- [Ejemplo de codigos](#Ejemplo-de-codigos)
 
 ## ¿Qué es?  
 ![image](https://github.com/user-attachments/assets/9f62ca3f-11e9-464d-9974-abbb120e2265)
@@ -281,6 +282,8 @@ Meteor es un framework orientado a la generación de aplicaciones web en tiempo 
 - **NaN:** Aunque "NaN" significa "not a number", su tipo (`typeof`) es **'Number'**.
 
 - **Ejecutando en un Solo Hilo:** JavaScript es un lenguaje de programación de **un solo hilo**, lo que significa que los accesos a distintos orígenes se realizan de forma secuencial. No se puede procesar información en paralelo, lo que limita la mejora del rendimiento al acceder a múltiples orígenes.
+
+## Ejemplos codigos
 
 [🏠 Volver a Inicio](Home)
 
