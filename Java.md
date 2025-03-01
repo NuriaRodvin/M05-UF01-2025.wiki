@@ -6,7 +6,7 @@
 - [IDEs](#ides)  
 - [Frameworks](#frameworks)  
 - [Curiosidades](#curiosidades)  
-- [Ejemplo de codigos](#Ejemplo de codigos) 
+- [Ejemplo de codigos](#Ejemplo-de-codigos) 
 
 ## ¿Qué es? 
 
