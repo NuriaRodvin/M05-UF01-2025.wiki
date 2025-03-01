@@ -283,7 +283,10 @@ Meteor es un framework orientado a la generación de aplicaciones web en tiempo 
 
 - **Ejecutando en un Solo Hilo:** JavaScript es un lenguaje de programación de **un solo hilo**, lo que significa que los accesos a distintos orígenes se realizan de forma secuencial. No se puede procesar información en paralelo, lo que limita la mejora del rendimiento al acceder a múltiples orígenes.
 
-## Ejemplos codigos
+## Ejemplo de codigos
+
+[Ejemplo de codigos JAVASCRIPT](https://github.com/NuriaRodvin/M05-UF01-2025/blob/6ce94eacdb195cc436e79e89858ce546bfb9dcff/Ejemplo%20de%20codigos%20JAVASCRIPT)
+
 
 [🏠 Volver a Inicio](Home)
 
