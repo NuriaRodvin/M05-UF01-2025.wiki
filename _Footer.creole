@@ -90,17 +90,21 @@ Existen muchos frameworks populares para Python, según el Proyecto, deberemos h
 **5. PyTest:** framework de pruebas que permite escribir pruebas de manera sencilla y flexible, con una sintaxis concisa y una gran cantidad de herramientas para facilitar las pruebas.
 
 🔎 Características: Detección automatica de pruebas,  soporte para pruebas de excepciones, Simplicidad y fácil uso.
+
 🪄 Ideal para: Proyectos que requieren pruebas automatizadas.
+
 
 **6.  Celery: ** es un framework distribuido de procesamiento de tareas. Se usa para ejecutar tareas de manera asíncrona o en segundo plano, lo que permite a las aplicaciones gestionar y procesar operaciones en tiempo real sin bloquear su flujo principal.
 
 🔎 Características: Asincrono, Escalable, Fiabilidad, Alta disponibilidad, Manejo de tareas largas.
+
 🪄 Ideal para: Aplicaciones web y otros proyectos que requieren procesamiento de tareas de larga duración sin afectar la interacción con los usuarios.
 
 **7.  Bottle:** 
 Descripción: es un micro-framework para la creación de aplicaciones web y APIs.
 
 🔎 Características: Es ligero, fácil de usar y perfecto para proyectos pequeños y medianos.
+
 🪄Ideal para: Aplicaciones y Apis pequeñas
 
 -------------
@@ -109,6 +113,6 @@ Cuando pensamos en el nombre "Python" podríamos pensar que proviene de la serpi
 La legibilidad cuenta" y "Lo simple es mejor que lo complejo”, son frases que provienen de la Filosofía Ben de Python, un libro escrito por Tim Peters, donde podemos ver los distintos principios de este lenguaje.
 Python tiene una gran comunidad y es utilizado por grandes empresas como Netflix, Facebook, Instagram, Google o Spotify. 
 
-**Dato Alucinante🚀 :** La NASA usa Python en muchos de sus proyectos de investigación y desarrollo. La Agencia Espacial Europea (ESA) también utiliza Python para procesar datos científicos y llevar a cabo simulaciones.
+**🚀Dato Alucinante🚀 :** La NASA usa Python en muchos de sus proyectos de investigación y desarrollo. La Agencia Espacial Europea (ESA) también utiliza Python para procesar datos científicos y llevar a cabo simulaciones.
 
-**Recomendaciones:** Es aconsejable usar Python 3, la versión más actual, ya que incluye mejoras importantes sobre Python 2. Aunque Python 2 dejó de recibir soporte oficial en 2020, aún se utiliza en algunos sistemas más antiguos. Por eso mismo, se recomienda a los nuevos programadores que trabajen con Python 3 para aprovechar sus características y soporte continuo.
+**💡Recomendaciones:** Es aconsejable usar Python 3, la versión más actual, ya que incluye mejoras importantes sobre Python 2. Aunque Python 2 dejó de recibir soporte oficial en 2020, aún se utiliza en algunos sistemas más antiguos. Por eso mismo, se recomienda a los nuevos programadores que trabajen con Python 3 para aprovechar sus características y soporte continuo.
