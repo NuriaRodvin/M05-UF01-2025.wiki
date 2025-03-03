@@ -67,6 +67,7 @@ Existen muchos frameworks populares para Python, según el Proyecto, deberemos h
 **1. Django: ** uno de los frameworks más populares para el desarrollo web en Python. Proporciona una estructura robusta con muchas funcionalidades listas para usar, como manejo de bases de datos, autenticación y administración del sitio.
 
 🔎 Características:  Rapido, Automático, Autenticación Integrada, completo y Seguro.
+
 🪄 Ideal para: Aplicaciones web complejas y de gran escala.
 
 **2. Flask:** a comparación con Django, Flash es un framework, ligero, flexible y minimalista, lo cual permite que los programadores usen las herramientas y bibliotecas que necesiten.
