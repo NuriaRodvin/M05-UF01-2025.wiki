@@ -49,7 +49,7 @@ Python tiene una amplia gama de aplicaciones. Algunas de las más comunes incluy
 
 -------------
 
-**5. 🌍 Entornos de Desarrollo:**
+** 🌍 Entornos de Desarrollo:**
 
 Un IDE es una herramienta que simplifica la redacción y depuración de código. Algunos de los más conocidos son:
 
@@ -104,7 +104,7 @@ Descripción: es un micro-framework para la creación de aplicaciones web y APIs
 🪄Ideal para: Aplicaciones y Apis pequeñas
 
 -------------
-**7.✨ Curiosidades del Lenguaje Python✨:**
+**✨ Curiosidades del Lenguaje Python✨:**
 Cuando pensamos en el nombre "Python" podríamos pensar que proviene de la serpiente🐍… sin embargo, no es así, Guido van Rossum era fanático del grupo de comedia británico Monty Python, así que decidió en su honor llamar a este lenguaje Python.
 La legibilidad cuenta" y "Lo simple es mejor que lo complejo”, son frases que provienen de la Filosofía Ben de Python, un libro escrito por Tim Peters, donde podemos ver los distintos principios de este lenguaje.
 Python tiene una gran comunidad y es utilizado por grandes empresas como Netflix, Facebook, Instagram, Google o Spotify. 
