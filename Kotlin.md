@@ -67,28 +67,35 @@ Kotlin es un lenguaje de programación moderno, estáticamente tipado y multipla
 ## 📚 Frameworks de Kotlin:
 
 ### Ktor
-🔎 Características: Framework ligero para aplicaciones web y APIs.
-🪄 Ideal para: Microservicios y proyectos asíncronos.
+> 🔎 Características: Framework ligero para aplicaciones web y APIs.
+
+> 🪄 Ideal para: Microservicios y proyectos asíncronos.
 
 ### Spring Boot + Kotlin
-🔎 Características: Integración fluida con Spring para aplicaciones empresariales.
-🪄 Ideal para: Backends complejos y escalables.
+> 🔎 Características: Integración fluida con Spring para aplicaciones empresariales.
+
+> 🪄 Ideal para: Backends complejos y escalables.
 
 ### Jetpack Compose
-🔎 Características: UI declarativa moderna para Android y desktop.
-🪄 Ideal para: Apps móviles con código mantenible.
+> 🔎 Características: UI declarativa moderna para Android y desktop.
+
+> 🪄 Ideal para: Apps móviles con código mantenible.
 
 ### Kotlin Multiplatform (KMP)
-🔎 Características: Comparte código entre plataformas (iOS, Android, web).
-🪄 Ideal para: Equipos que buscan reducir redundancia.
+> 🔎 Características: Comparte código entre plataformas (iOS, Android, web).
+
+> 🪄 Ideal para: Equipos que buscan reducir redundancia.
 
 ### Exposed
-🔎 Características: ORM ligero para bases de datos SQL.
-🪄 Ideal para: Gestión sencilla de datos.
+> 🔎 Características: ORM ligero para bases de datos SQL.
+
+> 🪄 Ideal para: Gestión sencilla de datos.
 
 ### MockK
-🔎 Características: Biblioteca de mocking para pruebas unitarias.
-🪄 Ideal para: Proyectos con TDD (Desarrollo Guiado por Pruebas).
+> 🔎 Características: Biblioteca de mocking para pruebas unitarias.
+
+> 🪄 Ideal para: Proyectos con TDD (Desarrollo Guiado por Pruebas).
+
 
 ***
 
