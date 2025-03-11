@@ -40,53 +40,53 @@ Kotlin es un lenguaje de programación moderno, estáticamente tipado y multipla
 
 ## 🔧 Utilidades de Kotlin:
 
-📱 Android: Lenguaje preferido para apps móviles (usado por Google, Uber, Trello).
+📱 **Android**: Lenguaje preferido para apps móviles (usado por Google, Uber, Trello).
 
-🌐 Backend: Frameworks como Ktor y Spring Boot permiten crear APIs escalables.
+🌐 **Backend**: Frameworks como Ktor y Spring Boot permiten crear APIs escalables.
 
-🖥️ Multiplataforma: Comparte lógica de negocio entre Android, iOS y web.
+🖥️ **Multiplataforma**: Comparte lógica de negocio entre Android, iOS y web.
 
-📊 Ciencia de datos: Uso creciente con bibliotecas como Kotlin DataFrame.
+📊 **Ciencia de datos**: Uso creciente con bibliotecas como Kotlin DataFrame.
 
-🎮 Desarrollo de juegos: Compatible con motores como LibGDX.
+🎮 **Desarrollo de juegos**: Compatible con motores como LibGDX.
 
 ***
 
 ## 🌍 Entornos de Desarrollo:
 
-IntelliJ IDEA: IDE oficial con soporte avanzado (autocompletado, depuración, refactorización).
+**IntelliJ IDEA**: IDE oficial con soporte avanzado (autocompletado, depuración, refactorización).
 
-Android Studio: Entorno especializado para Android, integrado con Kotlin.
+**Android Studio**: Entorno especializado para Android, integrado con Kotlin.
 
-VS Code: Editor ligero con extensiones como "Kotlin Language".
+**VS Code**: Editor ligero con extensiones como "Kotlin Language".
 
-Kotlin Playground: Entorno web para experimentar con código sin instalación.
+**Kotlin Playground**: Entorno web para experimentar con código sin instalación.
 
 ***
 
 ## 📚 Frameworks de Kotlin:
 
-Ktor
+### Ktor
 🔎 Características: Framework ligero para aplicaciones web y APIs.
 🪄 Ideal para: Microservicios y proyectos asíncronos.
 
-Spring Boot + Kotlin
+### Spring Boot + Kotlin
 🔎 Características: Integración fluida con Spring para aplicaciones empresariales.
 🪄 Ideal para: Backends complejos y escalables.
 
-Jetpack Compose
+### Jetpack Compose
 🔎 Características: UI declarativa moderna para Android y desktop.
 🪄 Ideal para: Apps móviles con código mantenible.
 
-Kotlin Multiplatform (KMP)
+### Kotlin Multiplatform (KMP)
 🔎 Características: Comparte código entre plataformas (iOS, Android, web).
 🪄 Ideal para: Equipos que buscan reducir redundancia.
 
-Exposed
+### Exposed
 🔎 Características: ORM ligero para bases de datos SQL.
 🪄 Ideal para: Gestión sencilla de datos.
 
-MockK
+### MockK
 🔎 Características: Biblioteca de mocking para pruebas unitarias.
 🪄 Ideal para: Proyectos con TDD (Desarrollo Guiado por Pruebas).
 
