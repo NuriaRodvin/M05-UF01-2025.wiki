@@ -51,8 +51,6 @@ Los entornos de desarrollo varían según el lenguaje de programación y el tipo
 - Usado principalmente para el desarrollo de aplicaciones móviles Android.
 - Frameworks populares: Ktor, Spring Boot. 
 
-### 🦀 [Rust](Rust)
-
 ---
 
 ## 📂 Contenido de la Wiki  
