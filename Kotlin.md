@@ -111,11 +111,6 @@ Su mascota es un duende azul llamado Kotlin Lang.
 
 ***
 
-## 🚀 Dato Alucinante:
-¡Netflix, Pinterest y Airbnb usan Kotlin en sus apps móviles! Además, empresas como Slack y Tesla lo emplean en sus sistemas backend.
-
-***
-
 ## 💡 Recomendaciones:
 
 Usa corrutinas para manejar operaciones asíncronas (evita el "callback hell").
